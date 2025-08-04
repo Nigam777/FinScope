@@ -1,0 +1,2 @@
+# FinScope
+money tracker
